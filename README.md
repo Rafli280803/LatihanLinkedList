@@ -1,3 +1,5 @@
-Contoh Megalodon Asli
+# Contoh Megalodon Asli 🦈
 
-![megalodon](latihanalgodat/image.png)
+Gambar di bawah ini merupakan contoh ilustrasi dari **Megalodon**, salah satu predator laut terbesar yang pernah hidup di Bumi.
+
+![Megalodon](image.png)
